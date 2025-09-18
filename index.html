@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dashboard</title>
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <div class="dashboard">
+
+    <!-- Sidebar -->
+    <aside class="sidebar">
+      <h2 class="logo">Dashboard</h2>
+      <nav>
+        <ul>
+          <li><img src="https://img.icons8.com/ios-filled/50/home.png" alt="Home icon"> Home</li>
+          <li><img src="https://img.icons8.com/ios-filled/50/user.png" alt="Profile icon"> Profile</li>
+          <li><img src="https://img.icons8.com/ios-filled/50/chat.png" alt="Messages icon"> Messages</li>
+          <li><img src="https://img.icons8.com/ios-filled/50/clock.png" alt="History icon"> History</li>
+          <li><img src="https://img.icons8.com/ios-filled/50/todo-list.png" alt="Tasks icon"> Tasks</li>
+          <li><img src="https://img.icons8.com/ios-filled/50/conference.png" alt="Communities icon"> Communities</li>
+        </ul>
+        <ul class="bottom-nav">
+          <li><img src="https://img.icons8.com/ios-filled/50/settings.png" alt="Settings icon"> Settings</li>
+          <li><img src="https://img.icons8.com/ios-filled/50/help.png" alt="Support icon"> Support</li>
+          <li><img src="https://img.icons8.com/ios-filled/50/privacy.png" alt="Privacy icon"> Privacy</li>
+        </ul>
+      </nav>
+    </aside>
+
+    <!-- Main Content -->
+    <main class="main">
+      <header class="topbar">
+        <input type="text" placeholder="Search..." class="search">
+        <div class="profile">
+          <img src="https://img.icons8.com/ios-filled/50/appointment-reminders.png" alt="Notification">
+          <span>Morgan Oakley</span>
+          <img src="https://img.icons8.com/ios-filled/50/user.png" class="avatar" alt="User avatar">
+        </div>
+      </header>
+
+      <div class="welcome">
+        <img src="https://img.icons8.com/ios-filled/50/happy.png" alt="smiley">
+        <p>Hi there,<br><strong>Morgan Oakley (@morgan)</strong></p>
+        <div class="buttons">
+          <button>New</button>
+          <button>Upload</button>
+          <button>Share</button>
+        </div>
+      </div>
+
+      <section class="content">
+        <!-- Left side (Projects) -->
+        <div class="projects">
+          <h3>Your Projects</h3>
+          <div class="cards">
+            <div class="card">
+              <h4>Super Cool Project</h4>
+              <p>Sed tempus ut lacus ut scelerisque...</p>
+              <div class="card-icons">
+                <img src="https://img.icons8.com/ios-filled/24/star.png" alt="star">
+                <img src="https://img.icons8.com/ios-filled/24/visible.png" alt="eye">
+                <img src="https://img.icons8.com/ios-filled/24/share.png" alt="share">
+              </div>
+            </div>
+            <div class="card">
+              <h4>Less Cool Project</h4>
+              <p>Nullam condimentum ipsum ut lectus...</p>
+              <div class="card-icons">
+                <img src="https://img.icons8.com/ios-filled/24/star.png" alt="star">
+                <img src="https://img.icons8.com/ios-filled/24/visible.png" alt="eye">
+                <img src="https://img.icons8.com/ios-filled/24/share.png" alt="share">
+              </div>
+            </div>
+            <div class="card">
+              <h4>Impossible App</h4>
+              <p>In hac habitasse platea dictumst...</p>
+              <div class="card-icons">
+                <img src="https://img.icons8.com/ios-filled/24/star.png" alt="star">
+                <img src="https://img.icons8.com/ios-filled/24/visible.png" alt="eye">
+                <img src="https://img.icons8.com/ios-filled/24/share.png" alt="share">
+              </div>
+            </div>
+            <div class="card">
+              <h4>Easy Peasy App</h4>
+              <p>Etiam cursus eros ac efficitur fringilla...</p>
+              <div class="card-icons">
+                <img src="https://img.icons8.com/ios-filled/24/star.png" alt="star">
+                <img src="https://img.icons8.com/ios-filled/24/visible.png" alt="eye">
+                <img src="https://img.icons8.com/ios-filled/24/share.png" alt="share">
+              </div>
+            </div>
+            <div class="card">
+              <h4>Ad Blocker</h4>
+              <p>Quisque eget rutrum nisl. Nam augue justo...</p>
+              <div class="card-icons">
+                <img src="https://img.icons8.com/ios-filled/24/star.png" alt="star">
+                <img src="https://img.icons8.com/ios-filled/24/visible.png" alt="eye">
+                <img src="https://img.icons8.com/ios-filled/24/share.png" alt="share">
+              </div>
+            </div>
+            <div class="card">
+              <h4>Money Maker</h4>
+              <p>Praesent convallis, libero quis congue...</p>
+              <div class="card-icons">
+                <img src="https://img.icons8.com/ios-filled/24/star.png" alt="star">
+                <img src="https://img.icons8.com/ios-filled/24/visible.png" alt="eye">
+                <img src="https://img.icons8.com/ios-filled/24/share.png" alt="share">
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right side (Announcements + Trending) -->
+        <aside class="side-info">
+          <div class="announcements">
+            <h3>Announcements</h3>
+            <ul>
+              <li><strong>Site Maintenance</strong><br>Vestibulum condimentum tellus...</li>
+              <li><strong>Community Share Day</strong><br>Nam vel lectus tincidunt...</li>
+              <li><strong>Updated Privacy Policy</strong><br>Phasellus efficitur nisi eget...</li>
+            </ul>
+          </div>
+          <div class="trending">
+            <h3>Trending</h3>
+            <ul>
+              <li><img src="https://img.icons8.com/color/48/dog.png" alt="user"> @tegan - World Peace Builder</li>
+              <li><img src="https://img.icons8.com/color/48/cat.png" alt="user"> @morgan - Super Cool Project</li>
+              <li><img src="https://img.icons8.com/color/48/fox.png" alt="user"> @kendall - Life Changing App</li>
+              <li><img src="https://img.icons8.com/color/48/unicorn.png" alt="user"> @alex - No Traffic Maker</li>
+            </ul>
+          </div>
+        </aside>
+      </section>
+    </main>
+  </div>
+</body>
+</html>
